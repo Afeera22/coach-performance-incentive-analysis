@@ -38,7 +38,7 @@ The project contains five tables:
 
 ## Dashboard Preview
 
-![Coach Performance Dashboard]([dashboard-screenshots/coach-performance-dashboard.webp](https://github.com/Afeera22/coach-performance-incentive-analysis/blob/main/coach-performance-dashboard.webp))
+![Coach Performance Dashboard](dashboard-screenshots/coach-performance-dashboard.webp)
 
 ## Project Structure
 - `coach_performance_dataset.sql` – Synthetic dataset and database setup
@@ -46,4 +46,4 @@ The project contains five tables:
 - `dashboard-screenshots/` – Metabase dashboard screenshots
 
 ## Key Takeaway
-This project demonstrates how SQL and business intelligence tools can be used to analyse operational performance, monitor client outcomes, and understand incentive expenditure in a health-tech business
+This project demonstrates how SQL and business intelligence tools can be used to analyse operational performance, monitor client outcomes, and understand incentive expenditure in a health-tech business.
