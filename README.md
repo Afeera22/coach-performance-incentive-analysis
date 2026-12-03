@@ -38,7 +38,7 @@ The project contains five tables:
 
 ## Dashboard Preview
 
-![Coach Performance Dashboard](dashboard-screenshots/coach-performance-dashboard.webp)
+![Coach Performance Dashboard]([dashboard-screenshots/coach-performance-dashboard.webp](https://github.com/Afeera22/coach-performance-incentive-analysis/blob/main/coach-performance-dashboard.webp))
 
 ## Project Structure
 - `coach_performance_dataset.sql` – Synthetic dataset and database setup
